@@ -1,0 +1,18 @@
+{
+  "P_BTS_dBm": 43,
+  "P_MS_dBm": 23,
+  "P_sens_dBm": -100,
+  "N_f": 124,
+  "f_port_MHz": 900,
+  "N": 7,
+  "SIR_min_dB": 17,
+  "Dst_ab": 20,
+  "T_act": 0.1,
+  "Pathloss_exp": 3.5,
+  "d0_km": 1,
+  "PL_d0_dB": null,
+  "allocation": "interleaved",
+  "grid_rows": 7,
+  "grid_cols": 7,
+  "zone_km2": 1000
+}
